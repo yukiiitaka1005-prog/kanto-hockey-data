@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 17:56",
+  "updated": "2026-12-06 17:58",
   "season": 2026,
   "rules": {"order":["東日本","関東1部","関東2部","関東3部","関東4部","関東5部"],"labels":{"東日本":"東日本","関東1部":"1部","関東2部":"2部","関東3部":"3部","関東4部":"4部","関東5部":"5部"},"stakes":{"東日本":{"up":false,"down":true,"podium":3},"関東1部":{"up":true,"down":true},"関東2部":{"up":true,"down":true},"関東3部":{"up":true,"down":true},"関東4部":{"up":true,"down":true,"lastPlayoff":true},"関東5部":{"up":true,"down":false}}},
   "schedule_source": "関東社会人ホッケーリーグ 総合日程（2026/9/17版）",
@@ -354,7 +354,7 @@
     "results": [
       ["東日本-1部", "Submarine", "Blue Panorama", 4, 1],
       ["3部-4部", "成城HC", "セントポールス", 1, 0],
-      ["2部-3部", "Alpinista信州", "ALDER飯能Sr", 3, 3, "Alpinista信州"],
+      ["2部-3部", "Alpinista信州", "ALDER飯能Sr", 3, 3, "Alpinista信州", "3-1"],
       ["4部-5部", "MITA40+", "2.THV", 0, 5, "不戦"]
     ]
   }
